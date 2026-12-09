@@ -1,0 +1,482 @@
+[
+  {
+    "city_slug": "amsterdam",
+    "name_ko": "암스테르담",
+    "name_en": "AMSTERDAM",
+    "country": "네덜란드",
+    "currency": "EUR",
+    "lat": 52.37,
+    "lon": 4.9,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "athens",
+    "name_ko": "아테네",
+    "name_en": "ATHENS",
+    "country": "그리스",
+    "currency": "EUR",
+    "lat": 37.98,
+    "lon": 23.73,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "auckland",
+    "name_ko": "오클랜드",
+    "name_en": "AUCKLAND",
+    "country": "뉴질랜드",
+    "currency": "NZD",
+    "lat": -36.85,
+    "lon": 174.76,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "bangkok",
+    "name_ko": "방콕",
+    "name_en": "BANGKOK",
+    "country": "태국",
+    "currency": "THB",
+    "lat": 13.75,
+    "lon": 100.5,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "berlin",
+    "name_ko": "베를린",
+    "name_en": "BERLIN",
+    "country": "독일",
+    "currency": "EUR",
+    "lat": 52.52,
+    "lon": 13.4,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "budapest",
+    "name_ko": "부다페스트",
+    "name_en": "BUDAPEST",
+    "country": "헝가리",
+    "currency": "HUF",
+    "lat": 47.5,
+    "lon": 19.04,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "calgary",
+    "name_ko": "캘거리",
+    "name_en": "CALGARY",
+    "country": "캐나다",
+    "currency": "CAD",
+    "lat": 51.05,
+    "lon": -114.07,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "copenhagen",
+    "name_ko": "코펜하겐",
+    "name_en": "COPENHAGEN",
+    "country": "덴마크",
+    "currency": "DKK",
+    "lat": 55.68,
+    "lon": 12.57,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "dubai",
+    "name_ko": "두바이",
+    "name_en": "DUBAI",
+    "country": "아랍에미리트",
+    "currency": "AED",
+    "lat": 25.2,
+    "lon": 55.27,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "fukuoka",
+    "name_ko": "후쿠오카",
+    "name_en": "FUKUOKA",
+    "country": "일본",
+    "currency": "JPY",
+    "lat": 33.59,
+    "lon": 130.4,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "hanoi",
+    "name_ko": "하노이",
+    "name_en": "HANOI",
+    "country": "베트남",
+    "currency": "VND",
+    "lat": 21.0,
+    "lon": 105.8,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "hongkong",
+    "name_ko": "홍콩",
+    "name_en": "HONG KONG",
+    "country": "홍콩",
+    "currency": "HKD",
+    "lat": 22.32,
+    "lon": 114.17,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "honolulu",
+    "name_ko": "호놀룰루",
+    "name_en": "HONOLULU",
+    "country": "미국",
+    "currency": "USD",
+    "lat": 21.31,
+    "lon": -157.86,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "istanbul",
+    "name_ko": "이스탄불",
+    "name_en": "ISTANBUL",
+    "country": "튀르키예",
+    "currency": "TRY",
+    "lat": 41.0,
+    "lon": 29.0,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "kolkata",
+    "name_ko": "콜카타",
+    "name_en": "KOLKATA",
+    "country": "인도",
+    "currency": "INR",
+    "lat": 22.57,
+    "lon": 88.36,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "kualalumpur",
+    "name_ko": "쿠알라룸푸르",
+    "name_en": "KUALA LUMPUR",
+    "country": "말레이시아",
+    "currency": "MYR",
+    "lat": 3.14,
+    "lon": 101.69,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "lisbon",
+    "name_ko": "리스본",
+    "name_en": "LISBON",
+    "country": "포르투갈",
+    "currency": "EUR",
+    "lat": 38.72,
+    "lon": -9.14,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "london",
+    "name_ko": "런던",
+    "name_en": "LONDON",
+    "country": "영국",
+    "currency": "GBP",
+    "lat": 51.5,
+    "lon": -0.13,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "losangeles",
+    "name_ko": "로스앤젤레스",
+    "name_en": "LOS ANGELES",
+    "country": "미국",
+    "currency": "USD",
+    "lat": 34.05,
+    "lon": -118.24,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "madrid",
+    "name_ko": "마드리드",
+    "name_en": "MADRID",
+    "country": "스페인",
+    "currency": "EUR",
+    "lat": 40.4,
+    "lon": -3.7,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "melbourne",
+    "name_ko": "멜버른",
+    "name_en": "MELBOURNE",
+    "country": "호주",
+    "currency": "AUD",
+    "lat": -37.81,
+    "lon": 144.96,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "mexicocity",
+    "name_ko": "멕시코시티",
+    "name_en": "MEXICO CITY",
+    "country": "멕시코",
+    "currency": "MXN",
+    "lat": 19.43,
+    "lon": -99.13,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "milan",
+    "name_ko": "밀라노",
+    "name_en": "MILAN",
+    "country": "이탈리아",
+    "currency": "EUR",
+    "lat": 45.46,
+    "lon": 9.19,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "munich",
+    "name_ko": "뮌헨",
+    "name_en": "MUNICH",
+    "country": "독일",
+    "currency": "EUR",
+    "lat": 48.14,
+    "lon": 11.58,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "newyork",
+    "name_ko": "뉴욕",
+    "name_en": "NEW YORK",
+    "country": "미국",
+    "currency": "USD",
+    "lat": 40.7,
+    "lon": -74.0,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "orlando",
+    "name_ko": "올랜도",
+    "name_en": "ORLANDO",
+    "country": "미국",
+    "currency": "USD",
+    "lat": 28.54,
+    "lon": -81.38,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "osaka",
+    "name_ko": "오사카",
+    "name_en": "OSAKA",
+    "country": "일본",
+    "currency": "JPY",
+    "lat": 34.7,
+    "lon": 135.5,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "oslo",
+    "name_ko": "오슬로",
+    "name_en": "OSLO",
+    "country": "노르웨이",
+    "currency": "NOK",
+    "lat": 59.91,
+    "lon": 10.75,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "paris",
+    "name_ko": "파리",
+    "name_en": "PARIS",
+    "country": "프랑스",
+    "currency": "EUR",
+    "lat": 48.85,
+    "lon": 2.35,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "portland",
+    "name_ko": "포틀랜드",
+    "name_en": "PORTLAND",
+    "country": "미국",
+    "currency": "USD",
+    "lat": 45.52,
+    "lon": -122.68,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "prague",
+    "name_ko": "프라하",
+    "name_en": "PRAGUE",
+    "country": "체코",
+    "currency": "CZK",
+    "lat": 50.08,
+    "lon": 14.44,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "riyadh",
+    "name_ko": "리야드",
+    "name_en": "RIYADH",
+    "country": "사우디아라비아",
+    "currency": "SAR",
+    "lat": 24.7,
+    "lon": 46.7,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "rome",
+    "name_ko": "로마",
+    "name_en": "ROME",
+    "country": "이탈리아",
+    "currency": "EUR",
+    "lat": 41.9,
+    "lon": 12.5,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "sacramento",
+    "name_ko": "새크라멘토",
+    "name_en": "SACRAMENTO",
+    "country": "미국",
+    "currency": "USD",
+    "lat": 38.58,
+    "lon": -121.49,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "saopaulo",
+    "name_ko": "상파울루",
+    "name_en": "SAO PAULO",
+    "country": "브라질",
+    "currency": "BRL",
+    "lat": -23.55,
+    "lon": -46.63,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "seoul",
+    "name_ko": "서울",
+    "name_en": "SEOUL",
+    "country": "한국",
+    "currency": "KRW",
+    "lat": 37.5,
+    "lon": 127.0,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "shanghai",
+    "name_ko": "상하이",
+    "name_en": "SHANGHAI",
+    "country": "중국",
+    "currency": "CNY",
+    "lat": 31.23,
+    "lon": 121.47,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "shenzhen",
+    "name_ko": "선전",
+    "name_en": "SHENZHEN",
+    "country": "중국",
+    "currency": "CNY",
+    "lat": 22.54,
+    "lon": 114.06,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "singapore",
+    "name_ko": "싱가포르",
+    "name_en": "SINGAPORE",
+    "country": "싱가포르",
+    "currency": "SGD",
+    "lat": 1.35,
+    "lon": 103.82,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "stockholm",
+    "name_ko": "스톡홀름",
+    "name_en": "STOCKHOLM",
+    "country": "스웨덴",
+    "currency": "SEK",
+    "lat": 59.33,
+    "lon": 18.07,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "sydney",
+    "name_ko": "시드니",
+    "name_en": "SYDNEY",
+    "country": "호주",
+    "currency": "AUD",
+    "lat": -33.87,
+    "lon": 151.21,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "taipei",
+    "name_ko": "타이베이",
+    "name_en": "TAIPEI",
+    "country": "대만",
+    "currency": "TWD",
+    "lat": 25.03,
+    "lon": 121.56,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "tokyo",
+    "name_ko": "도쿄",
+    "name_en": "TOKYO",
+    "country": "일본",
+    "currency": "JPY",
+    "lat": 35.7,
+    "lon": 139.7,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "toronto",
+    "name_ko": "토론토",
+    "name_en": "TORONTO",
+    "country": "캐나다",
+    "currency": "CAD",
+    "lat": 43.65,
+    "lon": -79.38,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "vancouver",
+    "name_ko": "밴쿠버",
+    "name_en": "VANCOUVER",
+    "country": "캐나다",
+    "currency": "CAD",
+    "lat": 49.28,
+    "lon": -123.12,
+    "is_eu_city": false
+  },
+  {
+    "city_slug": "vienna",
+    "name_ko": "빈",
+    "name_en": "VIENNA",
+    "country": "오스트리아",
+    "currency": "EUR",
+    "lat": 48.21,
+    "lon": 16.37,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "warsaw",
+    "name_ko": "바르샤바",
+    "name_en": "WARSAW",
+    "country": "폴란드",
+    "currency": "PLN",
+    "lat": 52.23,
+    "lon": 21.0,
+    "is_eu_city": true
+  },
+  {
+    "city_slug": "zurich",
+    "name_ko": "취리히",
+    "name_en": "ZURICH",
+    "country": "스위스",
+    "currency": "CHF",
+    "lat": 47.37,
+    "lon": 8.54,
+    "is_eu_city": false
+  }
+]

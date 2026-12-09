@@ -1,0 +1,67 @@
+{
+  "name": "tripbada-open-db",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-09T06:40:43Z",
+  "as_of_date": "2026-12-07",
+  "provider": "TripBada",
+  "site_url": "https://tripbada.com",
+  "open_data_url": "https://tripbada.com/open-data",
+  "mcp_endpoint": "https://tripbada.com/mcp",
+  "openapi_url": "https://tripbada.com/api/openapi.json",
+  "llms_txt_url": "https://tripbada.com/llms.txt",
+  "data_license": "CC-BY-4.0",
+  "code_license": "MIT",
+  "stats": {
+    "origins": 26,
+    "cities": 48,
+    "corridors": 1111,
+    "total_records": 6501,
+    "deal_records": 5115,
+    "walk_in_deal_records": 5089,
+    "hard_to_buy_records": 26,
+    "avoid_records": 1386,
+    "fx_currencies": 30
+  },
+  "files": [
+    {
+      "path": "data/tripbada_catalog.jsonl",
+      "bytes": 8565761,
+      "sha256": "7b0bc80e078b2609df8346d6bf300862d8fb70195811e21f8eecbd4855d16c89"
+    },
+    {
+      "path": "data/tripbada_catalog.csv",
+      "bytes": 4267402,
+      "sha256": "2181d19fbc752ab0a9a3e240cfede8d737b48e15c3be4e52e8dfd48705740ee4"
+    },
+    {
+      "path": "data/tripbada_open.sqlite",
+      "bytes": 6889472,
+      "sha256": "4e9403913a04f4623baf87bba68b0f29a64b94dde367b4c07fb7e697c2632af4"
+    },
+    {
+      "path": "data/origins.json",
+      "bytes": 12576,
+      "sha256": "7e89c2aa8ae5bd9ee86a4705dba3e7eeb8f031bc2d9da75860e7bf00725e7fa8"
+    },
+    {
+      "path": "data/cities.json",
+      "bytes": 10213,
+      "sha256": "40e20ae864e301f3b67195f51a9287ac521ff288c7eb280b4eab25c13c060462"
+    },
+    {
+      "path": "data/corridors_summary.json",
+      "bytes": 628986,
+      "sha256": "314e32a9ef903a039a89899a362664752b1094174f2bfb0f0c3bc005f14a6081"
+    },
+    {
+      "path": "data/fx_rates.json",
+      "bytes": 4790,
+      "sha256": "b0aadaf6e4a5016b7964cc23051dcde5854b20af4c2be03c7afb58591eb2797f"
+    },
+    {
+      "path": "schema/item.schema.json",
+      "bytes": 3482,
+      "sha256": "99fab6cf35cc0471f29041be59ed268ed823b1eadafaeccc884161754e17eb95"
+    }
+  ]
+}

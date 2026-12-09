@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tripbada.com/api/v1/open/schema.json",
+  "title": "TripBada Open Travel-Shopping Record",
+  "description": "One verified travel-shopping arbitrage deal or overpriced trap for an (origin, destination_city) corridor under 2026 customs rules.",
+  "type": "object",
+  "required": [
+    "record_id",
+    "record_type",
+    "origin_code",
+    "origin_currency",
+    "destination_city",
+    "destination_currency",
+    "sku",
+    "title",
+    "category",
+    "local_price",
+    "local_currency",
+    "local_tax_included",
+    "home_price",
+    "home_currency",
+    "estimated_net_saving_home_ccy",
+    "hard_to_buy",
+    "canonical_url",
+    "as_of",
+    "license"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "description": "Unique identifier '{origin}:{city}:{id}'"
+    },
+    "record_type": {
+      "type": "string",
+      "enum": [
+        "deal",
+        "avoid"
+      ]
+    },
+    "origin_code": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "origin_country": {
+      "type": "string"
+    },
+    "origin_currency": {
+      "type": "string"
+    },
+    "destination_city": {
+      "type": "string"
+    },
+    "destination_name_ko": {
+      "type": "string"
+    },
+    "destination_name_en": {
+      "type": "string"
+    },
+    "destination_country": {
+      "type": "string"
+    },
+    "destination_currency": {
+      "type": "string"
+    },
+    "sku": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "local_price": {
+      "type": "number",
+      "description": "Walk-in official or airport duty-free price in destination currency"
+    },
+    "local_currency": {
+      "type": "string"
+    },
+    "local_tax_included": {
+      "type": "boolean"
+    },
+    "home_price": {
+      "type": "number",
+      "description": "Realistic home street/official reference price in origin currency"
+    },
+    "home_currency": {
+      "type": "string"
+    },
+    "local_price_in_home_ccy": {
+      "type": "number"
+    },
+    "estimated_duty_in_home_ccy": {
+      "type": "number"
+    },
+    "estimated_net_saving_home_ccy": {
+      "type": "number"
+    },
+    "estimated_saving_pct": {
+      "type": "number"
+    },
+    "qty_max": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "alcohol": {
+      "type": "boolean"
+    },
+    "alcohol_ml": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "tax_exempt_intra_eu": {
+      "type": "boolean"
+    },
+    "hard_to_buy": {
+      "type": "boolean",
+      "description": "True if waitlist/lottery/drop item excluded from 3-night tourist hero bundles"
+    },
+    "hard_to_buy_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "seller": {
+      "type": "string"
+    },
+    "conditions": {
+      "type": "string"
+    },
+    "warning": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string"
+    },
+    "home_reference_url": {
+      "type": "string"
+    },
+    "thumbnail_url": {
+      "type": "string"
+    },
+    "canonical_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "as_of": {
+      "type": "string"
+    },
+    "license": {
+      "type": "string",
+      "const": "CC-BY-4.0"
+    }
+  }
+}

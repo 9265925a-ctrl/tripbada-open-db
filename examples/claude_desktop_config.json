@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "tripbada-remote": {
+      "url": "https://tripbada.com/mcp"
+    },
+    "tripbada-local": {
+      "command": "python",
+      "args": [
+        "mcp/tripbada_mcp_server.py"
+      ]
+    }
+  }
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "currency": "AED",
+    "rate_to_krw": 359.35,
+    "rate_to_usd": 0.272266,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "AUD",
+    "rate_to_krw": 845.2,
+    "rate_to_usd": 0.640376,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "BRL",
+    "rate_to_krw": 232.049298,
+    "rate_to_usd": 0.175815,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "CAD",
+    "rate_to_krw": 924.97,
+    "rate_to_usd": 0.700814,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "CHF",
+    "rate_to_krw": 1502.4,
+    "rate_to_usd": 1.138311,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "CNY",
+    "rate_to_krw": 182.1,
+    "rate_to_usd": 0.13797,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "CZK",
+    "rate_to_krw": 56.767742,
+    "rate_to_usd": 0.043011,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "DKK",
+    "rate_to_krw": 191.883287,
+    "rate_to_usd": 0.145383,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "EUR",
+    "rate_to_krw": 1425.57,
+    "rate_to_usd": 1.0801,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "GBP",
+    "rate_to_krw": 1709.05,
+    "rate_to_usd": 1.294882,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "HKD",
+    "rate_to_krw": 169.5,
+    "rate_to_usd": 0.128424,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "HUF",
+    "rate_to_krw": 3.55,
+    "rate_to_usd": 0.00269,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "INR",
+    "rate_to_krw": 15.6,
+    "rate_to_usd": 0.01182,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "JPY",
+    "rate_to_krw": 8.1953,
+    "rate_to_usd": 0.006209,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "KRW",
+    "rate_to_krw": 1.0,
+    "rate_to_usd": 0.000758,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "MAD",
+    "rate_to_krw": 132.4,
+    "rate_to_usd": 0.100314,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "MXN",
+    "rate_to_krw": 65.1,
+    "rate_to_usd": 0.049324,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "MYR",
+    "rate_to_krw": 298.5,
+    "rate_to_usd": 0.226162,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "NOK",
+    "rate_to_krw": 133.471877,
+    "rate_to_usd": 0.101127,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "NZD",
+    "rate_to_krw": 712.777448,
+    "rate_to_usd": 0.540044,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "PLN",
+    "rate_to_krw": 330.8,
+    "rate_to_usd": 0.250635,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "RUB",
+    "rate_to_krw": 13.8,
+    "rate_to_usd": 0.010456,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "SAR",
+    "rate_to_krw": 351.8,
+    "rate_to_usd": 0.266545,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "SEK",
+    "rate_to_krw": 124.9,
+    "rate_to_usd": 0.094632,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "SGD",
+    "rate_to_krw": 985.3,
+    "rate_to_usd": 0.746524,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "THB",
+    "rate_to_krw": 38.45,
+    "rate_to_usd": 0.029132,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "TRY",
+    "rate_to_krw": 36.2,
+    "rate_to_usd": 0.027427,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "TWD",
+    "rate_to_krw": 40.6,
+    "rate_to_usd": 0.030761,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "USD",
+    "rate_to_krw": 1319.85,
+    "rate_to_usd": 1.0,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  },
+  {
+    "currency": "VND",
+    "rate_to_krw": 0.052,
+    "rate_to_usd": 3.9e-05,
+    "source": "ECB 기준환율",
+    "as_of_date": "2026-12-07"
+  }
+]
