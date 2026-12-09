@@ -1,5 +1,5 @@
 ---
-license: cc-by-4.0
+license: cc-by-nc-4.0
 task_categories:
 - tabular-classification
 - question-answering
@@ -46,6 +46,8 @@ Every record compares a **walk-in official flagship, authorized store, or airpor
   author    = {TripBada},
   year      = {2026},
   url       = {https://tripbada.com/open-data},
-  license   = {CC-BY-4.0}
+  license   = {CC-BY-NC-4.0}
 }
 ```
+
+> **Non-Commercial Only**: This dataset is licensed under **CC BY-NC 4.0**. Commercial use is strictly prohibited without a separate written license (`support@tripbada.com`).

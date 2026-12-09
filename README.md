@@ -3,8 +3,8 @@
 > **The open-source, AI-agent-ready global travel-shopping & 2026 customs arbitrage database.**  
 > **26 origins × 48 global cities · 1,111 corridors · 6,501 verified walk-in & duty-free records** (`as_of: 2026-12-07`)
 
-[![License: Data CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![License: Code MIT](https://img.shields.io/badge/Code-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-red.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+[![Commercial Use: Prohibited](https://img.shields.io/badge/Commercial%20Use-Prohibited-critical.svg)](LICENSE)
 [![MCP Ready](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20stdio-purple.svg)](https://tripbada.com/mcp)
 [![Live Web](https://img.shields.io/badge/Live-tripbada.com-black.svg)](https://tripbada.com/open-data)
 
@@ -107,8 +107,8 @@ LIMIT 15;
 
 ---
 
-## License & Attribution
+## License & Non-Commercial Terms
 
-- **Data (`data/`, `schema/`)**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free for commercial, research, and AI agent use with attribution to **TripBada (`https://tripbada.com`)**.
-- **Code (`mcp/`, `skills/`, `examples/`)**: [MIT License](LICENSE).
+- **Data, Schemas, MCP Server & Code (`data/`, `schema/`, `mcp/`, `skills/`, `examples/`)**: [CC BY-NC 4.0 (Attribution-NonCommercial 4.0 International)](https://creativecommons.org/licenses/by-nc/4.0/) — **free for non-commercial personal, research, and open non-profit AI agent use** with attribution to **TripBada (`https://tripbada.com`)**.
+- **Commercial Use Prohibited (상업적 이용 불가)**: Commercial use, resale, paid API/MCP wrapping, ad-monetized apps, or commercial SaaS/AI embedding is strictly prohibited without a separate written commercial license (`support@tripbada.com`).
 - **Disclaimer**: Prices and customs estimates are reference snapshots for personal-use walk-in travel shopping; always verify live store inventory, exchange rates, and official customs regulations prior to purchase.

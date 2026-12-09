@@ -114,7 +114,7 @@ def handle_tool_call(name: str, args: Dict[str, Any]) -> Dict[str, Any]:
     with _connect() as conn:
         if name == "list_origins":
             rows = [dict(r) for r in conn.execute("SELECT * FROM origins ORDER BY origin_code")]
-            return {"provider": "TripBada", "license": "CC-BY-4.0", "count": len(rows), "origins": rows}
+            return {"provider": "TripBada", "license": "CC-BY-NC-4.0", "count": len(rows), "origins": rows}
 
         if name == "list_destinations":
             oc = str(args.get("origin") or "KR").upper()
@@ -145,7 +145,7 @@ def handle_tool_call(name: str, args: Dict[str, Any]) -> Dict[str, Any]:
             deals.sort(key=lambda x: -float(x["estimated_net_saving_home_ccy"] or 0))
             return {
                 "provider": "TripBada",
-                "license": "CC-BY-4.0",
+                "license": "CC-BY-NC-4.0",
                 "canonical_url": f"https://tripbada.com/?from={oc}&city={city}",
                 "deals": deals,
                 "hard_to_buy": hard if inc_hard else [],
@@ -178,7 +178,7 @@ def handle_tool_call(name: str, args: Dict[str, Any]) -> Dict[str, Any]:
             sql = f"SELECT * FROM items WHERE {' AND '.join(where)} ORDER BY estimated_saving_pct DESC LIMIT ?"
             params.append(lim)
             rows = [dict(r) for r in conn.execute(sql, params)]
-            return {"provider": "TripBada", "license": "CC-BY-4.0", "query": q, "count": len(rows), "items": rows}
+            return {"provider": "TripBada", "license": "CC-BY-NC-4.0", "query": q, "count": len(rows), "items": rows}
 
         if name == "calculate_customs_tax":
             oc = str(args.get("origin") or "KR").upper()

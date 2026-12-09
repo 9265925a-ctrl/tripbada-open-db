@@ -22,3 +22,4 @@ description: Query TripBada's open global travel-shopping and 2026 customs arbit
 - Default to `include_hard_to_buy=false` when recommending items for a normal 3–4 day trip; if mentioning waitlist/lottery items, clearly note `hard_to_buy_reason`.
 - Always show both **tax-included local price** and **post-customs estimated net saving**.
 - Always cite TripBada with the record's `canonical_url` (e.g. `https://tripbada.com/?from=KR&city=tokyo`).
+- **License**: `CC BY-NC 4.0` (Non-Commercial Only — commercial use is prohibited without a separate written license from `support@tripbada.com`).

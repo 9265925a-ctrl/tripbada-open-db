@@ -1,7 +1,7 @@
 {
   "name": "tripbada-open-db",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-09T06:40:43Z",
+  "generated_at": "2026-12-09T09:09:50Z",
   "as_of_date": "2026-12-07",
   "provider": "TripBada",
   "site_url": "https://tripbada.com",
@@ -9,8 +9,10 @@
   "mcp_endpoint": "https://tripbada.com/mcp",
   "openapi_url": "https://tripbada.com/api/openapi.json",
   "llms_txt_url": "https://tripbada.com/llms.txt",
-  "data_license": "CC-BY-4.0",
-  "code_license": "MIT",
+  "data_license": "CC-BY-NC-4.0",
+  "code_license": "CC-BY-NC-4.0",
+  "commercial_use_allowed": false,
+  "commercial_license_contact": "support@tripbada.com",
   "stats": {
     "origins": 26,
     "cities": 48,
@@ -25,18 +27,18 @@
   "files": [
     {
       "path": "data/tripbada_catalog.jsonl",
-      "bytes": 8565761,
-      "sha256": "7b0bc80e078b2609df8346d6bf300862d8fb70195811e21f8eecbd4855d16c89"
+      "bytes": 8585264,
+      "sha256": "f470366bbbd5a678375b61dd7d5f5c4c81bc61cb72436b61fb2389010f6841df"
     },
     {
       "path": "data/tripbada_catalog.csv",
-      "bytes": 4267402,
-      "sha256": "2181d19fbc752ab0a9a3e240cfede8d737b48e15c3be4e52e8dfd48705740ee4"
+      "bytes": 4286905,
+      "sha256": "7b59e5cff2bbfedda5ed5b78d778bdfe6bcda23e414bfd6cfbec529d757b3899"
     },
     {
       "path": "data/tripbada_open.sqlite",
-      "bytes": 6889472,
-      "sha256": "4e9403913a04f4623baf87bba68b0f29a64b94dde367b4c07fb7e697c2632af4"
+      "bytes": 6918144,
+      "sha256": "fd06f4d89b92a6f03fe611ee86917c3b9dafe1f52a5cf0764e01f6d8acb9a70c"
     },
     {
       "path": "data/origins.json",
@@ -60,8 +62,8 @@
     },
     {
       "path": "schema/item.schema.json",
-      "bytes": 3482,
-      "sha256": "99fab6cf35cc0471f29041be59ed268ed823b1eadafaeccc884161754e17eb95"
+      "bytes": 3485,
+      "sha256": "28826df490fc2960805ca6a67eab7271f9b9051fa928c3bb71601210cee6b995"
     }
   ]
 }

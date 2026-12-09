@@ -153,7 +153,7 @@
     },
     "license": {
       "type": "string",
-      "const": "CC-BY-4.0"
+      "const": "CC-BY-NC-4.0"
     }
   }
 }
