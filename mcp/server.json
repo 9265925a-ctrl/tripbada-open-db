@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.tripbada/travel-shopping-mcp",
-  "description": "Open travel-shopping & 2026 customs arbitrage database (26 origins, 48 cities, 1111 corridors, 6501 verified records).",
+  "description": "Free travel-shopping & 2026 customs arbitrage DB (26 origins, 48 cities, 1,111 corridors).",
   "version": "1.0.0",
   "websiteUrl": "https://tripbada.com/open-data",
   "remotes": [
