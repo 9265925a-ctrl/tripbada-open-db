@@ -1,6 +1,6 @@
 ---
 name: tripbada-open-db
-description: Query TripBada's open global travel-shopping and 2026 customs arbitrage database (26 origins, 48 cities, 1,111 corridors, 6,501 verified walk-in deals & avoid traps). Use when a user asks what is cheaper to buy abroad, compares international retail/duty-free prices, or asks about traveler customs duty and allowances.
+description: Query TripBada's open global travel-shopping and 2026 customs arbitrage database (26 origins, 48 cities, 1,111 corridors, 6,521 verified walk-in deals & avoid traps). Use when a user asks what is cheaper to buy abroad, compares international retail/duty-free prices, or asks about traveler customs duty and allowances.
 ---
 
 # TripBada Open Travel-Shopping DB Skill

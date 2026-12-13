@@ -1,7 +1,47 @@
+---
+license: cc-by-nc-4.0
+task_categories:
+- tabular-classification
+- question-answering
+- feature-extraction
+language:
+- ko
+- en
+tags:
+- travel-shopping
+- price-comparison
+- customs-duty
+- arbitrage
+- ai-agents
+- mcp
+- e-commerce
+size_categories:
+- 1K<n<10K
+pretty_name: TripBada Open Travel-Shopping & Customs Arbitrage DB
+configs:
+- config_name: default
+  default: true
+  data_files:
+  - split: train
+    path: data/tripbada_catalog.csv
+- config_name: corridors
+  data_files:
+  - split: train
+    path: data/corridors_summary.json
+- config_name: origins
+  data_files:
+  - split: train
+    path: data/origins.json
+- config_name: cities
+  data_files:
+  - split: train
+    path: data/cities.json
+---
+
 # TripBada Open Travel-Shopping Database (`tripbada-open-db`)
 
 > **The open-source, AI-agent-ready global travel-shopping & 2026 customs arbitrage database.**  
-> **26 origins × 48 global cities · 1,111 corridors · 6,501 verified walk-in & duty-free records** (`as_of: 2026-12-07`)
+> **26 origins × 48 global cities · 1,111 corridors · 6,521 verified walk-in & duty-free records** (`as_of: 2026-12-11`)
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-red.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 [![Commercial Use: Prohibited](https://img.shields.io/badge/Commercial%20Use-Prohibited-critical.svg)](LICENSE)
@@ -59,7 +99,7 @@ Connect directly to the hosted read-only Streamable HTTP MCP endpoint:
 | `https://tripbada.com/llms-full.txt` | `text/markdown` | Complete API + schema + 26-origin customs reference |
 | `https://tripbada.com/api/openapi.json` | `OpenAPI 3.1` | Tool/Action schema for ChatGPT, Gemini, LangChain |
 | `https://tripbada.com/api/v1/open/manifest.json` | `JSON` | Live dataset counts, checksums, download URLs |
-| `https://tripbada.com/api/v1/open/catalog.jsonl` | `NDJSON` | Stream all `6,501` records |
+| `https://tripbada.com/api/v1/open/catalog.jsonl` | `NDJSON` | Stream all `6,521` records |
 | `https://tripbada.com/api/v1/open/catalog.csv` | `CSV` | Pandas / Excel / DuckDB ready |
 | `https://tripbada.com/api/v1/open/tripbada_open.sqlite` | `SQLite 3 + FTS5` | Portable offline database |
 | `https://tripbada.com/api/v1/open/corridors?origin=KR&city=copenhagen&format=md` | `JSON / MD` | Full corridor dossier |
@@ -96,8 +136,8 @@ LIMIT 15;
 
 | File | Description |
 | :--- | :--- |
-| `data/tripbada_catalog.jsonl` | `6,501` flat NDJSON records (`5,089` walk-in deals, `26` hard-to-buy flagged, `1,386` avoid traps) |
-| `data/tripbada_catalog.csv` | Flat UTF-8 CSV table with identical columns |
+| `data/tripbada_catalog.jsonl` | `6,521` flat NDJSON records (`5,069` walk-in deals, `23` hard-to-buy flagged, `23` price-pending, `1,406` avoid traps) |
+| `data/tripbada_catalog.csv` | Flat UTF-8 CSV table with identical columns (default Hugging Face Viewer & Parquet split; `4,981` deals include both local & home source URLs) |
 | `data/tripbada_open.sqlite` | Portable SQLite 3 database with `origins`, `cities`, `corridors`, `fx_rates`, `items`, and `items_fts` (FTS5) |
 | `data/origins.json` | 26 origin countries + 2026 customs allowances & tax rates |
 | `data/cities.json` | 48 global destination cities with coordinates & local currencies |
